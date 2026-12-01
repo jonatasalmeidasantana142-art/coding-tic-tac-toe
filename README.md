@@ -92,6 +92,28 @@ O projeto utiliza Git e GitHub para controle de versão e organização do desen
 
 A branch `main` contém a versão estável do projeto.
 
+## Estrutura do projeto
+
+```text
+coding-tic-tac-toe/
+├── docs/
+│   └── testes.md
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Board.jsx
+│   │   ├── Game.jsx
+│   │   ├── Square.jsx
+│   │   └── Status.jsx
+│   ├── styles/
+│   │   ├── game.css
+│   │   └── global.css
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+
 ## Licença
 
 Este projeto está licenciado sob a licença MIT.
